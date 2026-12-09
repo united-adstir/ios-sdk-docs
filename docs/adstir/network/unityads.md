@@ -16,23 +16,13 @@ UnityAdsのSDKは、VideoAdSDKBundledのパッケージに同梱されており�
     UnityAds SDKはSwiftが使用されています。  
     プロジェクトでSwiftを使用していない場合はプロジェクトに空のSwiftファイルを追加してください。
 
-### CocoaPodsを利用して組み込む場合
-
-CocoaPodsでの導入については[こちら](../init/cocoapods.md)をご覧ください。
-
-UnityAdsを利用される場合、Podfileに下記の記述を追記します。
-
-```
-pod 'AdStir-Ads-SDK/UnityAds'
-```
-
 ### Swift Package Managerを利用して組み込む場合
 
 Swift Package Managerでの導入については[こちら](../init/spm.md)をご覧ください。
 
 UnityAdsを利用される場合、下記のGitHubリポジトリを検索し、パッケージを追加してください。
 
-```
+```text
 https://github.com/united-adstir/adstirsdk-mediationadapter-unityads-swift-package.git
 ```
 

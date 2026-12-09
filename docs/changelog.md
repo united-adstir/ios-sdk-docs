@@ -5,6 +5,11 @@
     !!! info
         SKAdNetworkIdsの最終更新日 : {{config.skadnid_updated_at}}
 
+## v2.17.10 (2026/12/09)
+
+* IMobile SDK の Swift Package Managerでの導入方法を変更
+* CocoaPodsの更新を終了
+
 ## v2.17.9 (2026/10/23)
 
 * 動画リワード広告、全画面インタースティシャル広告、アプリ起動時広告の安定性向上

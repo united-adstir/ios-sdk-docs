@@ -2,6 +2,10 @@
 
 [CocoaPods](https://guides.cocoapods.org/using/getting-started)を利用してSDKをプロジェクトに取り込むことが可能です。
 
+!!! warning
+    CocoaPodsは[読み取り専用モード](https://blog.cocoapods.org/CocoaPods-Specs-Repo/)になりました。  
+    v2.17.10以降のSDKを利用する場合はSwift Package Managerをご利用ください。
+
 ## Podfileの作成
 
 プロジェクトにPodfileが存在しない場合は、組み込む対象の.xcodeprojファイルがあるディレクトリに移動し、下記のコマンドでPodfileを作成します。
