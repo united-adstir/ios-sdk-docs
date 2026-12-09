@@ -334,6 +334,18 @@
           
           
 
+
+  <li class="md-nav__item">
+    <a href="spm.html" title="Swift Package Manager" class="md-nav__link">
+      Swift Package Manager
+    </a>
+  </li>
+
+        
+          
+          
+          
+
   
 
 
@@ -405,18 +417,6 @@
   
 </nav>
     
-  </li>
-
-        
-          
-          
-          
-
-
-  <li class="md-nav__item">
-    <a href="spm.html" title="Swift Package Manager" class="md-nav__link">
-      Swift Package Manager
-    </a>
   </li>
 
         
@@ -1361,6 +1361,11 @@
                 
                 <h1 id="cocoapodsを利用した組み込み"><a class="toclink" href="#cocoapodsを利用した組み込み">CocoaPodsを利用した組み込み</a><a class="headerlink" href="#cocoapodsを利用した組み込み" title="Permanent link">&para;</a></h1>
 <p><a href="https://guides.cocoapods.org/using/getting-started">CocoaPods</a>を利用してSDKをプロジェクトに取り込むことが可能です。</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>CocoaPodsは<a href="https://blog.cocoapods.org/CocoaPods-Specs-Repo/">読み取り専用モード</a>になりました。<br />
+v2.17.10以降のSDKを利用する場合はSwift Package Managerをご利用ください。</p>
+</div>
 <h2 id="podfileの作成"><a class="toclink" href="#podfileの作成">Podfileの作成</a><a class="headerlink" href="#podfileの作成" title="Permanent link">&para;</a></h2>
 <p>プロジェクトにPodfileが存在しない場合は、組み込む対象の.xcodeprojファイルがあるディレクトリに移動し、下記のコマンドでPodfileを作成します。</p>
 <div class="codehilite"><pre><span></span>$ pod init
