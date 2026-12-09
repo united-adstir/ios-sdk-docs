@@ -13,21 +13,11 @@
 IronSourceのSDKは、VideoAdSDKBundledのパッケージに同梱されております。
 作成された動画枠の`動画SDK (iOS)`より取得いただけます。
 
-バナー広告を利用し、CocoaPodsを利用していない場合は営業担当までお問い合わせください。
+バナー広告を利用し、Swift Packager Managerを利用していない場合は営業担当までお問い合わせください。
 
 !!! info
     IronSource SDKはSwiftが使用されています。  
     プロジェクトでSwiftを使用していない場合はプロジェクトに空のSwiftファイルを追加してください。
-
-### CocoaPodsを利用して組み込む場合
-
-CocoaPodsでの導入については[こちら](../init/cocoapods.md)をご覧ください。
-
-IronSourceを利用される場合、Podfileに下記の記述を追記します。
-
-```
-pod 'AdStir-Ads-SDK/IronSource'
-```
 
 ### Swift Package Managerを利用して組み込む場合
 
@@ -35,7 +25,7 @@ Swift Package Managerでの導入については[こちら](../init/spm.md)を�
 
 IronSourceを利用される場合、下記のGitHubリポジトリを検索し、パッケージを追加してください。
 
-```
+```text
 https://github.com/united-adstir/adstirsdk-mediationadapter-ironsource-swift-package.git
 ```
 

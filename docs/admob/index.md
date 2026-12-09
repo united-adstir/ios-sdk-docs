@@ -14,7 +14,25 @@ AdMobアダプタは[Google Mobile Ads SDK version {{config.version.google}}](ht
 
 [AdMobメディエーション](https://developers.google.com/admob/ios/mediate?hl=ja)を行うために、アドネットワークのSDKとアダプターをプロジェクトへ導入します。
 
+#### Swift Package Managerを利用している場合
+
+Xcodeのメニューの `File > Add Package Dependencies...` から、下記のGitHubリポジトリを検索し、パッケージを追加してください。
+
+```text
+https://github.com/united-adstir/adstirsdk-admobadapter-swift-package.git
+https://github.com/united-adstir/adstirsdk-mediationadapter-imobile-swift-package.git
+https://github.com/united-adstir/adstirsdk-mediationadapter-ironsource-swift-package.git
+https://github.com/united-adstir/adstirsdk-mediationadapter-maio-swift-package.git
+https://github.com/united-adstir/adstirsdk-mediationadapter-tiktok-swift-package.git
+https://github.com/united-adstir/adstirsdk-mediationadapter-unityads-swift-package.git
+```
+
 #### CocoaPodsを利用している場合
+
+!!! warning
+    CocoaPodsは[読み取り専用モード](https://blog.cocoapods.org/CocoaPods-Specs-Repo/)になりました。  
+    v2.17.10以降のSDKを利用する場合はSwift Package Managerをご利用ください。
+
 Podfileへ下記のものを記述することで、adstirが利用するアドネットワークのSDKとアダプターを一括で導入することができます。
 
 ```
@@ -24,19 +42,6 @@ pod 'AdStir-Ads-SDK/IronSource'
 pod 'AdStir-Ads-SDK/Maio'
 pod 'AdStir-Ads-SDK/TikTok'
 pod 'AdStir-Ads-SDK/UnityAds'
-```
-
-#### Swift Package Managerを利用している場合
-
-Xcodeのメニューの `File > Add Package Dependencies...` から、下記のGitHubリポジトリを検索し、パッケージを追加してください。
-
-```
-https://github.com/united-adstir/adstirsdk-admobadapter-swift-package.git
-https://github.com/united-adstir/adstirsdk-mediationadapter-imobile-swift-package.git
-https://github.com/united-adstir/adstirsdk-mediationadapter-ironsource-swift-package.git
-https://github.com/united-adstir/adstirsdk-mediationadapter-maio-swift-package.git
-https://github.com/united-adstir/adstirsdk-mediationadapter-tiktok-swift-package.git
-https://github.com/united-adstir/adstirsdk-mediationadapter-unityads-swift-package.git
 ```
 
 #### 手動で導入する場合

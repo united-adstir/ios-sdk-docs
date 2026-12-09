@@ -19,7 +19,7 @@ extra:
   language: 'jp'
   config:
     version:
-      adstir: 2.17.9
+      adstir: 2.17.10
       applovin: 13.4.0
       imobile: 2.3.4
       ironsource: 9.4.1
@@ -27,7 +27,7 @@ extra:
       tiktok: 8.1.0.6
       unityads: 4.17.0
       google: 13.3.0
-    sample_url: 'https://dl.ad-stir.com/sample/AdstirAdsSdkiOS-2.17.6-SampleApp.zip'
+    sample_url: 'https://dl.ad-stir.com/sample/AdstirAdsSdkiOS-2.17.10-SampleApp.zip'
     skadnid_updated_at: '2026/10/19'
 
 # CSSの設定
@@ -57,8 +57,8 @@ nav:
   - はじめに: adstir/index.md
   - 初期設定:
     - SDKの組み込み:
-      - CocoaPods: adstir/init/cocoapods.md
       - Swift Package Manager: adstir/init/spm.md
+      - CocoaPods: adstir/init/cocoapods.md
       - 手動組み込み: adstir/init/manual_integration.md
       - iOS14以降の対応: adstir/init/ios14.md
   - 対応ネットワーク:
